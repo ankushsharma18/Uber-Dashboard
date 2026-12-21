@@ -57,5 +57,5 @@ This project presents an interactive Power BI dashboard designed to analyze Uber
 The primary objective of this project is to transform raw ride booking data into meaningful and actionable insights that can support business decision-making, improve operational efficiency, and enhance customer satisfaction.
 
 ## Dashboard Image
-(https://github.com/ankushsharma18/Uber-Dashboard/blob/main/Uber_Dashboard.png)
+![Dashboard Preview].(https://github.com/ankushsharma18/Uber-Dashboard/blob/main/Uber_Dashboard.png)
 
